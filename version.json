@@ -1,0 +1,11 @@
+{
+    "minimum":  "0.0.0",
+    "windows":  {
+                    "version":  "0.63.21",
+                    "installer":  "downloads/Mission-Setup-x64.msi",
+                    "sha256":  "dfb2cd25e8ac0b4a160c56ace51e22ade319965bfbcea78a1d062909ddd7b048"
+                },
+    "macos":  {
+                  "version":  "0.58.3"
+              }
+}
