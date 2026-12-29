@@ -4,9 +4,10 @@
   <meta name="mission-windows-version" content="0.63.160">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mission – 프로젝트 일정 관리</title>
-  <meta name="description" content="PM과 직장인을 위한 프로젝트 일정, 작업 트래커, 회의록, 명함 관리 앱. Android, Windows, macOS에서 내려받으세요.">
-  <meta property="og:title" content="Mission – 프로젝트 일정 관리">
+  <title>Mission – 프로젝트 관리·협업툴, 일정·할 일 관리</title>
+  <meta name="description" content="PM과 직장인을 위한 프로젝트 관리·팀 협업툴. 프로젝트 일정, 할 일과 작업 트래커, 간트 차트·보드, 회의록, 명함 관리를 한 앱에서. Android, Windows, macOS에서 내려받으세요.">
+  <meta name="keywords" content="Mission, project, project 관리, 프로젝트, 협업툴, 프로젝트 관리, 프로젝트 관리 앱, 프로젝트 관리 프로그램, 프로젝트 일정 관리, 프로젝트 플래너, 팀 협업, 팀 협업툴, 협업 도구, 업무 관리, 일감 관리, 할 일 관리, 일정 관리, 팀 일정 공유, 프로젝트 보드, 업무 보드, 칸반 보드, 간트 차트, 작업 트래커, 회의록, 명함 관리, 달력, 위젯, Windows 프로젝트 관리, project management, project management app, project management software, project planning, project planner, project scheduling, team collaboration, collaboration tool, task management, task tracker, schedule management, shared calendar, Kanban board, Gantt chart, AI 일정 관리, MCP 일정 조회, MCP 일정 등록">
+  <meta property="og:title" content="Mission – 프로젝트 관리·협업툴, 일정·할 일 관리">
   <meta property="og:description" content="일정 · 프로젝트 · 명함 · 메모 · 회의록을 한 앱에서.">
   <meta property="og:image" content="https://janny003.github.io/mission/assets/screens/desktop_schedule.png?v=0.63.160-160">
   <link rel="icon" href="assets/icon.png">
@@ -199,9 +200,18 @@
       로그인하지 않아도 기기 안에 저장해서 쓸 수 있어요.</p>
 
     <section id="claude-mcp" class="older" aria-labelledby="claude-mcp-title">
-      <h3 id="claude-mcp-title">Claude Code에서 Mission 일정 조회·등록 (Windows)</h3>
-      <p>Claude Code에게 “다음 주 일정 알려줘”, “내일 오후 2시 설계 검토 회의 Mission에 등록해 줘”처럼 말하면
-        Mission 일정을 조회하고 등록해요. Windows 전용이고, Mission 0.63.160 이상(위의 MSI 또는 Microsoft Store)이 필요해요.
+      <h3 id="claude-mcp-title">AI에서 Mission 일정 조회·등록</h3>
+      <p>MCP(Model Context Protocol)는 AI 도구가 Mission 같은 앱에 연결하는 표준입니다.
+        Windows에서 Mission을 실행하고 사용하는 AI 도구에 Mission MCP를 연결하면,
+        대화 중 일정을 조회하거나 새 일정을 등록할 수 있습니다.
+        예: “다음 주 일정 알려줘”, “금요일 오후 3시에 회의 일정을 등록해 줘”.</p>
+      <ul>
+        <li><b>Claude Code</b>: 일정 조회와 등록을 확인했어요. 아래 순서로 한 번 연결해 주세요.</li>
+        <li><b>Codex</b>: 일정 조회를 확인했어요. 같은 연결 스크립트를 Codex의 MCP 서버로 등록해 쓰면 돼요.</li>
+        <li><b>Gemini CLI</b>: 이 PC의 일정 조회를 확인했어요. 처음 쓸 때 Gemini CLI 로그인이 필요해요.</li>
+      </ul>
+      <p>ChatGPT, Claude, Gemini의 웹·모바일 앱에서는 아직 연결할 수 없어요.
+        Windows 전용이고, Mission 0.63.160 이상(위의 MSI)이 필요해요.
         등록할 때는 이 PC에서 Mission이 켜져 있어야 해요. 로그인한 상태면 내 계정 일정에 들어가 다른 기기와 동기화되고,
         로그인하지 않았으면 이 PC의 게스트 일정에 들어가요.</p>
       <ol>
